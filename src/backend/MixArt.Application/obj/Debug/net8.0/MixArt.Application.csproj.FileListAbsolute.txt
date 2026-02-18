@@ -1,0 +1,15 @@
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/bin/Debug/net8.0/MixArt.Application.deps.json
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/bin/Debug/net8.0/MixArt.Application.dll
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/bin/Debug/net8.0/MixArt.Application.pdb
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/bin/Debug/net8.0/MixArt.Domain.dll
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/bin/Debug/net8.0/MixArt.Domain.pdb
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/obj/Debug/net8.0/MixArt.Application.csproj.AssemblyReference.cache
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/obj/Debug/net8.0/MixArt.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/obj/Debug/net8.0/MixArt.Application.AssemblyInfoInputs.cache
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/obj/Debug/net8.0/MixArt.Application.AssemblyInfo.cs
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/obj/Debug/net8.0/MixArt.Application.csproj.CoreCompileInputs.cache
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/obj/Debug/net8.0/MixArt.Application.csproj.CopyComplete
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/obj/Debug/net8.0/MixArt.Application.dll
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/obj/Debug/net8.0/refint/MixArt.Application.dll
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/obj/Debug/net8.0/MixArt.Application.pdb
+/Users/teste/Desktop/mixart/src/backend/MixArt.Application/obj/Debug/net8.0/ref/MixArt.Application.dll

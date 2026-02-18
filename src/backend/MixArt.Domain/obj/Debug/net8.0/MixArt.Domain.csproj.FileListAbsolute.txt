@@ -1,0 +1,11 @@
+/Users/teste/Desktop/mixart/src/backend/MixArt.Domain/bin/Debug/net8.0/MixArt.Domain.deps.json
+/Users/teste/Desktop/mixart/src/backend/MixArt.Domain/bin/Debug/net8.0/MixArt.Domain.dll
+/Users/teste/Desktop/mixart/src/backend/MixArt.Domain/bin/Debug/net8.0/MixArt.Domain.pdb
+/Users/teste/Desktop/mixart/src/backend/MixArt.Domain/obj/Debug/net8.0/MixArt.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/teste/Desktop/mixart/src/backend/MixArt.Domain/obj/Debug/net8.0/MixArt.Domain.AssemblyInfoInputs.cache
+/Users/teste/Desktop/mixart/src/backend/MixArt.Domain/obj/Debug/net8.0/MixArt.Domain.AssemblyInfo.cs
+/Users/teste/Desktop/mixart/src/backend/MixArt.Domain/obj/Debug/net8.0/MixArt.Domain.csproj.CoreCompileInputs.cache
+/Users/teste/Desktop/mixart/src/backend/MixArt.Domain/obj/Debug/net8.0/MixArt.Domain.dll
+/Users/teste/Desktop/mixart/src/backend/MixArt.Domain/obj/Debug/net8.0/refint/MixArt.Domain.dll
+/Users/teste/Desktop/mixart/src/backend/MixArt.Domain/obj/Debug/net8.0/MixArt.Domain.pdb
+/Users/teste/Desktop/mixart/src/backend/MixArt.Domain/obj/Debug/net8.0/ref/MixArt.Domain.dll

@@ -1,0 +1,45 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: src/backend/MixArt.API/Dockerfile
+    container_name: mixart-api
+    ports:
+      - "5001:80"
+    environment:
+      ASPNETCORE_URLS: "http://+:80"
+      # Connection string PostgreSQL (env: ConnectionStrings__Default e DefaultConnection para o app)
+      ConnectionStrings__Default: "Host=postgres;Port=5432;Database=mixart;Username=postgres;Password=postgres"
+      ConnectionStrings__DefaultConnection: "Host=postgres;Port=5432;Database=mixart;Username=postgres;Password=postgres"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - mixart-net
+
+  postgres:
+    image: postgres:15
+    container_name: mixart-postgres
+    environment:
+      POSTGRES_DB: mixart
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d mixart"]
+      interval: 2s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
+    networks:
+      - mixart-net
+
+volumes:
+  postgres_data:
+
+networks:
+  mixart-net:
+    driver: bridge
